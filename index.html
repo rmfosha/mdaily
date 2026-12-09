@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4efe5">
+  <meta name="description" content="One little rabbit hole every day.">
+  <title>365 Days of Discovery</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="config.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="wordmark" href="./" aria-label="365 Days of Discovery home"><span class="mark" aria-hidden="true">✳</span> A DAILY DISCOVERY</a>
+    <button class="text-button" id="today-button" type="button">Today <span aria-hidden="true">↗</span></button>
+  </header>
+  <main>
+    <section class="intro" aria-labelledby="page-title">
+      <p class="eyebrow">A LITTLE SOMETHING TO PONDER</p>
+      <h1 id="page-title">365 Days of<br><em>Discovery</em></h1>
+      <p class="intro-copy">A small story, a curious fact, or a question worth carrying into your day.</p>
+    </section>
+    <nav class="toolbar" aria-label="Entry controls">
+      <label class="date-control"><span class="sr-only">Choose a date</span><input id="date-picker" type="date"></label>
+      <button class="round-button" id="random-button" type="button" aria-label="Open a random discovery" title="Surprise me">↻</button>
+      <button class="favorite-filter" id="favorites-button" type="button" aria-pressed="false"><span aria-hidden="true">♡</span> Favorites <span id="favorite-count">0</span></button>
+    </nav>
+    <article id="entry" class="entry" aria-live="polite" aria-busy="true"></article>
+    <footer><span>MADE FOR THE JOY OF FINDING OUT</span><span>TAKE THE LONG WAY HOME ↗</span></footer>
+  </main>
+</body>
+</html>
